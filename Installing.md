@@ -18,7 +18,7 @@ brew install cheat
 First, install the dependencies:
 
 ```sh
-[sudo] pip install docopt pygments pyxdg
+[sudo] pip install docopt pygments appdirs
 ```
 
 Then clone this repository:
