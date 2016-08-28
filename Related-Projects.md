@@ -13,6 +13,11 @@ A clever gem from 2006 that clearly had similar motivations. It is unclear wheth
 ### [dufferzafar/cheat][dufferzafar-cheat] ###
 An implementation in golang that has syntax highlighting and allows to copy cheats directly to clipboard.
 
+### [cheatly] ###
+Yet another Ruby gem.
+
+[cheatly]:   https://github.com/arthurnn/cheatly
+
 [jahendrie]:               https://github.com/jahendrie
 [lucaswerkmeister-cheats]: https://github.com/lucaswerkmeister/cheats   
 [jahendrie-cheat]:         https://github.com/jahendrie/cheat
