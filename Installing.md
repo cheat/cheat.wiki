@@ -7,6 +7,18 @@ There are several methods for installing `cheat` on your system.
 [sudo] pip install cheat
 ```
 
+it is also possible to install cheat as user only by running
+
+```sh
+pip install --user cheat
+```
+
+then you have extend your `PATH` to include $HOME/.local/bin:
+
+export PATH="$HOME/.local/bin:$PATH"
+
+This line can be added to your bashrc/zshrc.
+
 ### homebrew ###
 To install `cheat` using homebrew, run:
 
