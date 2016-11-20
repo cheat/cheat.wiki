@@ -21,6 +21,9 @@ An implementation in golang that has syntax highlighting and allows to copy chea
 ### [cheatly] ###
 Yet another Ruby gem.
 
+### [chhsiao90/cheat-ext][chhsiao90-cheat-ext] ###
+An extension for cheat that help to download and manage cheatsheets
+
 [cheatly]:   https://github.com/arthurnn/cheatly
 
 [jahendrie]:               https://github.com/jahendrie
@@ -29,3 +32,4 @@ Yet another Ruby gem.
 [cheat-rubygem]:           http://errtheblog.com/posts/21-cheat
 [dufferzafar-cheat]:       https://github.com/dufferzafar/cheat
 [tldr]:                    https://github.com/tldr-pages/tldr
+[chhsiao90-cheat-ext]:     https://github.com/chhsiao90/cheat-ext
