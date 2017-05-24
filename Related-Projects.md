@@ -24,6 +24,17 @@ Yet another Ruby gem.
 ### [chhsiao90/cheat-ext][chhsiao90-cheat-ext] ###
 An extension for cheat that help to download and manage cheatsheets
 
+### [cheat.sh] ###
+
+cheat sheet as a service.
+Uses cheat, tldr and several other cheat sheets repositories as its backend
+
+```
+    $ curl cheat.sh
+```
+
+[cheat.sh]:                https://github.com/chubin/cheat.sh
+
 [cheatly]:   https://github.com/arthurnn/cheatly
 
 [jahendrie]:               https://github.com/jahendrie
