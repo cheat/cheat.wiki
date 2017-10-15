@@ -28,6 +28,13 @@ To install `cheat` using homebrew, run:
 brew install cheat
 ```
 
+### Nix/NixOS ###
+To install `cheat` using Nix, run:
+
+```sh
+nix-env -i cheat
+```
+
 ### manually ###
 First, install the dependencies:
 
