@@ -27,6 +27,13 @@ To install `cheat` using homebrew, run:
 ```sh
 brew install cheat
 ```
+### Fedora ###
+To install 'cheat' in Fedora,
+
+```sh
+sudo dnf copr enable tkorbar/cheat
+sudo dnf install cheat
+```
 
 ### Nix/NixOS ###
 To install `cheat` using Nix, run:
