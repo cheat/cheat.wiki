@@ -39,6 +39,9 @@ Uses cheat, tldr and several other cheat sheets repositories as its backend
 ### [bropages] ###
 examples for command line programs ordered by community votes
 
+### [alfred-cheat] ###
+An implementation (workflow) of this concept intended for Alfred on macOS platform, with the additional feature of fuzzy searching in each sheet.
+
 
 [cheat.sh]:                https://github.com/chubin/cheat.sh
 [cheatly]:   https://github.com/arthurnn/cheatly
@@ -50,3 +53,4 @@ examples for command line programs ordered by community votes
 [tldr]:                    https://github.com/tldr-pages/tldr
 [chhsiao90-cheat-ext]:     https://github.com/chhsiao90/cheat-ext
 [bropages]:                http://bropages.org/
+[alfred-cheat]:            https://github.com/wx-Yao/alfred-cheat
